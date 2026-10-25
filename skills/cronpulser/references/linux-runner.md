@@ -19,15 +19,15 @@ build provenance.
 2. On the machine, run it as a user with sudo:
 
 ```bash
-curl -fsSL https://downloads.cronpulser.com/runner/install-runner.sh | \
+curl -fsSL https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.5/install-runner.sh | \
 sudo sh -s -- \
   --server https://api.cronpulser.com \
   --token cp_runner_xxxxxxxxx \
   --version 0.3.5
 ```
 
-The installer downloads the binary from the GitHub Release for that version
-(0.3.1 and 0.3.2 come from `downloads.cronpulser.com`), verifies its SHA-256
+The installer downloads the binary from the GitHub Release for that version,
+verifies its SHA-256
 against the release's `SHA256SUMS`, creates the `cronpulser` user,
 installs `/usr/local/bin/cronpulser-runner`, writes `/etc/cronpulser/runner.yaml`
 (owned by root, readable by the `cronpulser` group, mode 0640), enables the systemd unit, and starts it. The Runner shows as
@@ -44,7 +44,7 @@ Upgrade with `--upgrade`; it keeps the registration, credentials, the
 `runner.yaml` jobs and the execution cache, and needs no token:
 
 ```bash
-curl -fsSL https://downloads.cronpulser.com/runner/install-runner.sh | \
+curl -fsSL https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.5/install-runner.sh | \
 sudo sh -s -- --upgrade --version 0.3.5
 ```
 
