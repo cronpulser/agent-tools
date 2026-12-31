@@ -2,8 +2,8 @@
 
 [CronPulser](https://cronpulser.com) is a hosted cron scheduler. It owns the
 schedule and starts the work: it calls your HTTP endpoints or webhooks on a
-cron expression with a timezone, runs commands on your own Linux or Windows
-machines through CronPulser Runner, and records every execution with status,
+cron expression with a timezone, runs commands on your own Linux, macOS or
+Windows machines through CronPulser Runner, and records every execution with status,
 timing and optional response logging. Alerts fire on failures, slow runs,
 unexpected output, and schedules that stop running.
 

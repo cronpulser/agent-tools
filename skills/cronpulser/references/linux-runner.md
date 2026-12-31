@@ -19,11 +19,11 @@ build provenance.
 2. On the machine, run it as a user with sudo:
 
 ```bash
-curl -fsSL https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.5/install-runner.sh | \
+curl -fsSL https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.8/install-runner.sh | \
 sudo sh -s -- \
   --server https://api.cronpulser.com \
   --token cp_runner_xxxxxxxxx \
-  --version 0.3.5
+  --version 0.3.8
 ```
 
 The installer downloads the binary from the GitHub Release for that version,
@@ -44,8 +44,8 @@ Upgrade with `--upgrade`; it keeps the registration, credentials, the
 `runner.yaml` jobs and the execution cache, and needs no token:
 
 ```bash
-curl -fsSL https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.5/install-runner.sh | \
-sudo sh -s -- --upgrade --version 0.3.5
+curl -fsSL https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.8/install-runner.sh | \
+sudo sh -s -- --upgrade --version 0.3.8
 ```
 
 The new binary validates the existing `runner.yaml` first and changes nothing

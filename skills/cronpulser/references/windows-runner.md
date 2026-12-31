@@ -18,11 +18,11 @@ A user-facing walkthrough with a Task Scheduler comparison is at
 2. In PowerShell opened as Administrator:
 
 ```powershell
-Invoke-WebRequest https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.5/install-runner.ps1 -OutFile .\install-runner.ps1
+Invoke-WebRequest https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.8/install-runner.ps1 -OutFile .\install-runner.ps1
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install-runner.ps1 `
   -Server https://api.cronpulser.com `
   -Token cp_runner_xxxxxxxxx `
-  -Version 0.3.5
+  -Version 0.3.8
 ```
 
 The installer downloads the binary from the GitHub Release for that version
@@ -35,8 +35,8 @@ Upgrade with `-Upgrade`; it keeps the registration, credentials, the
 `runner.yaml` jobs and the execution cache, and needs no token:
 
 ```powershell
-Invoke-WebRequest https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.5/install-runner.ps1 -OutFile .\install-runner.ps1
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install-runner.ps1 -Upgrade -Version 0.3.5
+Invoke-WebRequest https://github.com/cronpulser/cronpulser-runner/releases/download/v0.3.8/install-runner.ps1 -OutFile .\install-runner.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install-runner.ps1 -Upgrade -Version 0.3.8
 ```
 
 The new binary validates the existing `runner.yaml` first and changes nothing

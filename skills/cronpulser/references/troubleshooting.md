@@ -36,11 +36,11 @@ A member tried to move it into a project they are not assigned to.
 
 **Failed immediately, duration ~0, Runner job**
 The Runner was offline at dispatch. CronPulser does not queue missed runs.
-Check `systemctl status cronpulser-runner` or `Get-Service CronPulserRunner`
+Check `systemctl status cronpulser-runner`, `sudo cronpulser-runner status` (macOS) or `Get-Service CronPulserRunner`
 and the Runners page online state.
 
 **Failed, stderr "Permission denied" / "Access is denied"**
-The service identity (`cronpulser` on Linux, LocalService on Windows) lacks
+The service identity (`cronpulser` on Linux, `_cronpulser` on macOS, LocalService on Windows) lacks
 access to a path. On Windows with SQL Server backups, the SQL Server service
 account is the one writing the file. See the Runner references.
 
